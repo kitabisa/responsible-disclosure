@@ -55,26 +55,43 @@ scopes:
     - value: kitabisa.com
     - value: accounts.kitabisa.com
     - value: core.kitabisa.com
-    - value: donasi.kitabisa.com
+    - value: geni.kitabisa.com
+    - value: gate.kitabisa.com
+    - value: gateway.kitabisa.com
     - value: galangdana.kitabisa.com
     - value: galang-dana.kitabisa.com
-    - value: geni.kitabisa.com
+    - value: dana.kitabisa.com
+    - value: gogive.kitabisa.com
+    - value: pulang.kitabisa.com
+    - value: pulang-api.kitabisa.com
+    - value: salam.kitabisa.com
     - value: <a href="https://play.google.com/store/apps/details?id=com.kitabisa.android">Android</a>
     - value: <a href="https://apps.apple.com/id/app/kitabisa/id1458307938">iOS</a>
-    - value: waf.teler.app
     - value: <a href="https://github.com/kitabisa?type=source">https://github.com/kitabisa/*</a>
   out:
     - "*.kitabisa.com"
+    - "*.kitabisa.xyz"
+    - "*.ktbs.xyz"
     - blog.kitabisa.com
-    - "*docs.kitabisa.com"
+    - help.kitabisa.com
+    - laporandonasi.kitabisa.com
+    - petakebaikan.kitabisa.com
     - imgix.kitabisa.com
     - maintenance.kitabisa.com
     - static*.kitabisa.com
-    - "*.ktbs.dev"
+    - "*docs.kitabisa.com"
     - "*.ktbs.in"
     - "*.ktbs.io"
+    - "*.ktbs.us"
     - "*.kitabisa.cc"
     - "*.kitabisa.org"
+    - "*.salingjaga.com"
+    - "*.kitajaga.id"
+    - "*.kitabisa.life"
+    - "*.kitabisalife.com"
+    - "*.asuransikitabisa.com"
+    - "*.amanahgitha.com"
+    - "*.salamsetara.com"
 
 commitments:
   - Respond to your report promptly, and work with you to understand and validate your report;

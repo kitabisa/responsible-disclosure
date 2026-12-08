@@ -51,7 +51,7 @@ In participating in our vulnerability disclosure program in good faith, we ask t
 
 ## Official Channels 
 
-Please report security issues via **{{ site.email }}**, providing all relevant information. The more details you provide, the easier it will be for us to triage and fix the issue.
+Please report security issues via **{{ site.email }}**, providing all relevant information. The more details you provide, the easier it will be for us to triage and fix the issue. Send each vulnerability in a separate email. If you chain vulnerabilities to show impact, report the chain in one email.
 
 The Kitabisa security team recommends to use [this PGP key](/cert.txt) to sign all security notifications and encourages others to use this key when sending sensitive information to us.
 

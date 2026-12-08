@@ -53,13 +53,13 @@ In participating in our vulnerability disclosure program in good faith, we ask t
 
 Please report security issues via **{{ site.email }}**, providing all relevant information. The more details you provide, the easier it will be for us to triage and fix the issue.
 
-The Kitabisa security team recommends to use [this PGP key](/pgp.txt) to sign all security notifications and encourages others to use this key when sending sensitive information to us.
+The Kitabisa security team recommends to use [this PGP key](/cert.txt) to sign all security notifications and encourages others to use this key when sending sensitive information to us.
 
 <details>
 	<summary>PGP fingerprint: <code>{{ site.pgp_fingerprint }}</code></summary>
 
 <pre>
-{% include_relative pgp.txt %}
+{% include_relative cert.txt %}
 </pre>
 </details>
 

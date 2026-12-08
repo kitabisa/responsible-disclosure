@@ -185,7 +185,6 @@ expectations:
   - Play by the rules, including following this policy and any other relevant agreements. If there is any inconsistency between this policy and any other applicable terms, the terms of this policy will prevail;
   - Report any vulnerability you’ve discovered promptly;
   - Reproduce each vulnerability yourself on an in-scope system and include a working Proof of Concept. We close reports with unverified or fabricated findings and may stop reviewing reports from repeat senders;
-  - Tell us whether and how you used AI tools to find the vulnerability or write the report;
   - Send reports and answer our follow-up questions yourself, not through an automated agent;
   - Avoid violating the privacy of others, disrupting our systems, destroying data, and/or harming user experience;
   - Limit the duration of the fundraising campaign to <b>1 day</b> during testing;

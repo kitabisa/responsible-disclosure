@@ -202,6 +202,10 @@ harbors:
   - Exempt from restrictions in our Terms of Service (TOS) and/or Acceptable Usage Policy (AUP) that would interfere with conducting security research, and we waive those restrictions on a limited basis; and
   - Lawful, helpful to the overall security of the Internet, and conducted in good faith.
 
+# Report form. The Turnstile site key is public; the secret is not stored here.
+report:
+  turnstile_sitekey: "0x4AAAAAAGvzgzfmnDezxCqq"
+
 # Site general settings
 lang: "en"
 lang_alternate: "id_ID"

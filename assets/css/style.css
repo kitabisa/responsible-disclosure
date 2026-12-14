@@ -153,3 +153,82 @@ main header {
 	padding-bottom: 15px;
 	border: 0;
 }
+
+#report-form label {
+	display: block;
+	margin-top: 20px;
+	font-weight: bold;
+}
+
+#report-form label.check {
+	font-weight: normal;
+}
+
+#report-form input[type="text"],
+#report-form input[type="email"],
+#report-form select,
+#report-form textarea {
+	box-sizing: border-box;
+	width: 100%;
+	margin-top: 6px;
+	padding: 8px;
+	font: inherit;
+	color: inherit;
+	background-color: #0D0D0D;
+	border: 1px dashed rgba(255,255,255,0.5);
+}
+
+#report-form textarea {
+	min-height: 8em;
+	resize: vertical;
+}
+
+#report-form input[type="file"] {
+	display: block;
+	margin-top: 6px;
+}
+
+#report-form .help {
+	margin: 4px 0 0;
+	font-size: 14px;
+	color: rgba(255,255,255,0.6);
+}
+
+#report-form .cf-turnstile {
+	margin-top: 20px;
+}
+
+/* The Turnstile widget has a fixed size; undo the 80% width that `main iframe` sets. */
+#report-form .cf-turnstile iframe {
+	width: 300px;
+	margin-left: 0;
+	border: 0;
+}
+
+#report-form button {
+	margin-top: 20px;
+	padding: 8px 20px;
+	font: inherit;
+	font-weight: bold;
+	color: rgba(255,255,255,1);
+	background-color: #0D0D0D;
+	border: 1px dashed rgba(255,255,255,0.8);
+	cursor: pointer;
+}
+
+#report-form button:hover:not(:disabled) {
+	border-color: rgb(0, 174, 239);
+}
+
+#report-form button:disabled {
+	color: rgba(255,255,255,0.5);
+	cursor: default;
+}
+
+.report-ok {
+	color: greenyellow;
+}
+
+.report-error {
+	color: red;
+}

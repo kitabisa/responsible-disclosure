@@ -8,6 +8,8 @@ Everything related to scopes, bounties, commitments, expectations, etc. is defin
 
 Hall of Fame data is in `_data/thanks.yaml`.
 
+The `/report/` form posts to a Cloudflare Worker kept in a separate private repository. The field names and limits in `report.md` and `assets/js/report.js` must match that Worker.
+
 ### Bounty
 
 Use `bounty-calc.py` to calculate bounty amount.

@@ -130,7 +130,7 @@ announcement: |-
   -----END PGP SIGNATURE-----
 
 # Policy settings
-email: infosec@kitabisa.com
+email: security@kitabisa.com
 pgp_fingerprint: C0E57CADA740A99A0539B8D3928C399465137A9C1E7CE88689C1DD4A0E72F414 
 scopes:
   in:
